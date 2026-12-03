@@ -1,7 +1,7 @@
 {
   "$schema": "https://code.claude.com/schemas/marketplace.json",
   "name": "neodemos",
-  "description": "NeoDemos: raadsinformatie van Nederlandse gemeenteraden, met de bron erbij.",
+  "description": "NeoDemos: raadsinformatie van Nederlandse gemeenteraden, met de bron erbij. Voor samenvattingen en concepttekst schrijft een AI-model van Anthropic (Claude) het antwoord; zoekresultaten komen rechtstreeks uit de raadsstukken.",
   "version": "1.0.0",
   "owner": {
     "name": "NeoDemos",
@@ -14,9 +14,9 @@
     {
       "name": "neodemos",
       "displayName": "NeoDemos",
-      "description": "Het voorwerk is gedaan, het denkwerk is aan jou: doorzoek raadsstukken, moties, begrotingen en stemmingen vanuit je AI-app, met de bron erbij.",
+      "description": "Het voorwerk is gedaan, het denkwerk is aan jou: doorzoek raadsstukken, moties, begrotingen en stemmingen vanuit je AI-app, met de bron erbij. Voor samenvattingen en concepttekst schrijft een AI-model van Anthropic (Claude) het antwoord; zoekresultaten komen rechtstreeks uit de raadsstukken.",
       "source": "./plugins/neodemos",
-      "version": "0.3.44",
+      "version": "0.3.45",
       "author": {
         "name": "NeoDemos",
         "url": "https://neodemos.nl"

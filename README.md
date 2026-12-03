@@ -4,6 +4,8 @@ Het voorwerk is gedaan, het denkwerk is aan jou. NeoDemos ontsluit openbare raad
 
 De contextprimer vertelt wie er nu in het college zit en welke coalities er waren. Het instrumentadvies zegt of je met een motie, een amendement of een initiatiefvoorstel het verst komt. Je laat een concepttekst beoordelen, verzamelt context met citaten, en laat een fractienotitie of raadsstuk opstellen met de bronvermelding er al in.
 
+Voor samenvattingen en concepttekst schrijft een AI-model van Anthropic (Claude) het antwoord; zoekresultaten komen rechtstreeks uit de raadsstukken.
+
 Je logt één keer in met je NeoDemos-account. Fractieleden lezen ook hun fractiewerkruimte en slaan daar stukken op na bevestiging. Documentatie: <https://neodemos.nl/koppelen>.
 
 Deze repository bevat de plugin-manifesten en het beeldmateriaal. De server en
