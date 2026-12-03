@@ -1,8 +1,8 @@
 {
   "name": "neodemos",
   "displayName": "NeoDemos",
-  "version": "0.3.44",
-  "description": "Het voorwerk is gedaan, het denkwerk is aan jou: doorzoek raadsstukken, moties, begrotingen en stemmingen vanuit je AI-app, met de bron erbij.",
+  "version": "0.3.45",
+  "description": "Het voorwerk is gedaan, het denkwerk is aan jou: doorzoek raadsstukken, moties, begrotingen en stemmingen vanuit je AI-app, met de bron erbij. Voor samenvattingen en concepttekst schrijft een AI-model van Anthropic (Claude) het antwoord; zoekresultaten komen rechtstreeks uit de raadsstukken.",
   "author": {
     "name": "NeoDemos",
     "url": "https://neodemos.nl",
